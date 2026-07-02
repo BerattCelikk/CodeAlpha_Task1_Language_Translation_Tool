@@ -1,17 +1,17 @@
-# 🌐 Language Translation Tool
+# Language Translation Tool
 
 > **CodeAlpha AI Internship — Task 1**  
 > A production-grade, premium language translation web application built with React, TypeScript, and modern web technologies.
 
 ---
 
-## 📋 Overview
+## Overview
 
 LinguaFlow is a professional language translation tool that enables seamless translation between **100+ languages** with advanced features including real-time text translation, auto-detection, text-to-speech, translation history, analytics dashboard, and full dark mode support. Designed with a glassmorphism UI, smooth animations, and enterprise-grade state management.
 
 ---
 
-## ✨ Features
+## Features
 
 - **100+ Languages** — Full language support with flag icons, native names, and language group filtering
 - **Auto Language Detection** — Smart detection using script ranges and keyword analysis
@@ -39,7 +39,7 @@ LinguaFlow is a professional language translation tool that enables seamless tra
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technology |
 |----------|-----------|
@@ -56,7 +56,7 @@ LinguaFlow is a professional language translation tool that enables seamless tra
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 # Clone the repository
@@ -76,7 +76,7 @@ The app will be available at `http://localhost:5173` by default.
 
 ---
 
-## 🏗️ Building for Production
+## Building for Production
 
 ```bash
 npm run build
@@ -100,7 +100,7 @@ dist/
 
 ---
 
-## 🧠 Architecture
+## Architecture
 
 ```
 src/
@@ -138,7 +138,7 @@ src/
 
 ---
 
-## 🔌 API Integration
+## API Integration
 
 The app uses the **MyMemory Translation API** (free tier, no API key required):
 
@@ -156,7 +156,7 @@ https://api.mymemory.translated.net/get?q={text}&langpair={source}|{target}
 
 ---
 
-## 🎨 Design System
+## Design System
 
 - **Typography**: Inter (UI), Geist (Display) via Google Fonts
 - **Color Palette**: Deep Blue (#1F4788) primary, Teal (#0EA5A8) secondary
@@ -168,7 +168,7 @@ https://api.mymemory.translated.net/get?q={text}&langpair={source}|{target}
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Translation Interface | Dark Mode |
 |----------------------|-----------|
@@ -184,7 +184,7 @@ https://api.mymemory.translated.net/get?q={text}&langpair={source}|{target}
 
 ---
 
-## ✅ Accessibility
+## Accessibility
 
 - WCAG 2.1 AA compliant
 - ARIA labels on all interactive elements
@@ -195,18 +195,3 @@ https://api.mymemory.translated.net/get?q={text}&langpair={source}|{target}
 - High contrast mode compatible
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👤 Author
-
-**Berat Celik** — AI Intern at CodeAlpha  
-[GitHub](https://github.com/BerattCelikk) | [LinkedIn](https://linkedin.com/in/berattcelikk)
-
----
-
-> Built with ❤️ as part of the CodeAlpha AI Internship Program
